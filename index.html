@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incubadora Holográfica — Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="frame"></div>
+
+<div id="boot"><span>A iniciar sistema holográfico…</span></div>
+
+<header class="hud tl">
+  <h1>INCUBADORA</h1>
+  <p>Portal holográfico · Navegação</p>
+</header>
+<div class="hud br"><i></i> Sistema online</div>
+<div id="hint">Passe o rato sobre uma esfera e clique para explorar</div>
+
+<aside id="panel" aria-hidden="true">
+  <button id="close" aria-label="Fechar painel">×</button>
+  <span id="idx"></span>
+  <h2 id="ptitle"></h2>
+  <p id="pdesc"></p>
+  <ul id="pfeat"></ul>
+  <button id="pbtn" class="cta"></button>
+</aside>
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/objects/Lensflare.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
